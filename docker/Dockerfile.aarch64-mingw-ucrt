@@ -1,5 +1,5 @@
 # Ensure this version matches the rack-compiler-version in Gemfile
-FROM ghcr.io/rake-compiler/rake-compiler-dock-image:1.12.0-mri-aarch64-mingw-ucrt
+FROM ghcr.io/rake-compiler/rake-compiler-dock-image:1.13.0.rc1-mri-aarch64-mingw-ucrt
 
 ENV RUBY_TARGET="aarch64-mingw-ucrt" \
     RUST_TARGET="aarch64-pc-windows-gnullvm" \
@@ -8,7 +8,7 @@ ENV RUBY_TARGET="aarch64-mingw-ucrt" \
     RUSTUP_HOME="/usr/local/rustup" \
     CARGO_HOME="/usr/local/cargo" \
     PATH="/usr/local/cargo/bin:/llvm-mingw/bin:$PATH" \
-    LIBCLANG_PATH="/usr/lib/llvm-10/lib" \
+    LIBCLANG_PATH="/usr/lib/llvm-14/lib" \
     CC_aarch64_pc_windows_gnullvm="aarch64-w64-mingw32-clang" \
     CXX_aarch64_pc_windows_gnullvm="aarch64-w64-mingw32-clang++" \
     AR_aarch64_pc_windows_gnullvm="aarch64-w64-mingw32-ar" \

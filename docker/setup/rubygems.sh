@@ -7,8 +7,8 @@ set -euo pipefail
 source /lib.sh
 
 main() {
-  rubygems_version="3.5.23"
-  bundler_version="2.5.23"
+  rubygems_version="4.1.1"
+  bundler_version="4.1.1"
 
   gem update --no-document --system $rubygems_version
   gem install bundler:$bundler_version --no-document
