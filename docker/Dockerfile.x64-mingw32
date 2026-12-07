@@ -1,5 +1,5 @@
 # Ensure this version matches the rack-compiler-version in Gemfile
-FROM ghcr.io/rake-compiler/rake-compiler-dock-image:1.12.0-mri-x64-mingw32
+FROM ghcr.io/rake-compiler/rake-compiler-dock-image:1.13.0.rc1-mri-x64-mingw32
 
 ENV RUBY_TARGET="x64-mingw32" \
     RUST_TARGET="x86_64-pc-windows-gnu" \
@@ -8,8 +8,8 @@ ENV RUBY_TARGET="x64-mingw32" \
     RUSTUP_HOME="/usr/local/rustup" \
     CARGO_HOME="/usr/local/cargo" \
     PATH="/usr/local/cargo/bin:$PATH" \
-    BINDGEN_EXTRA_CLANG_ARGS_x86_64_pc_windows_gnu="--sysroot=/usr/x86_64-w64-mingw32 -I/usr/lib/llvm-10/lib/clang/10.0.0/include" \
-    LIBCLANG_PATH="/usr/lib/llvm-10/lib/" \
+    BINDGEN_EXTRA_CLANG_ARGS_x86_64_pc_windows_gnu="--sysroot=/usr/x86_64-w64-mingw32 -I/usr/lib/llvm-14/lib/clang/14.0.0/include" \
+    LIBCLANG_PATH="/usr/lib/llvm-14/lib/" \
     CC_x86_64_pc_windows_gnu="x86_64-w64-mingw32-gcc" \
     CXX_x86_64_pc_windows_gnu="x86_64-w64-mingw32-g++" \
     AR_x86_64_pc_windows_gnu="x86_64-w64-mingw32-ar" \
